@@ -2,4 +2,9 @@
     <string name="app_name">AndroidAssignments</string>
     <string name="hello_message">Xin Chao</string>
     <string name="ButtonText">Toi la nut bam</string>
+
+    <string name="login_text">Dang nhap</string>
+    <string name="login_hint">Ten dang nhap</string>
+    <string name="password_text">mat khau</string>
+    <string name="switch_text">cai ni lam gi?</string>
 </resources>
