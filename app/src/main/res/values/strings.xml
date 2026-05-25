@@ -8,4 +8,13 @@
     <string name="login_hint">login name</string>
     <string name="password_text">password</string>
     <string name="switch_text">what does this do?</string>
+
+
+    <string name="email_format_error">Invalid Email Address! Please try again.</string>
+    <string name="email_empty_error">Email address cannot be emptied!</string>
+    <string name="password_empty_error">Password cannot be emptied!</string>
+    <string name="exit_title">Exit Activity</string>
+    <string name="exit_message">Do you want to finish this activity?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
 </resources>

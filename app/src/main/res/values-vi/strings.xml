@@ -7,4 +7,12 @@
     <string name="login_hint">Ten dang nhap</string>
     <string name="password_text">mat khau</string>
     <string name="switch_text">cai ni lam gi?</string>
+
+    <string name="email_format_error">Email sai format. Hay dien lai</string>
+    <string name="email_empty_error">Email khong the de trong</string>
+    <string name="password_empty_error">Password khong the de trong</string>
+    <string name="exit_title">Thoat khoi</string>
+    <string name="exit_message">Ban muon cham dut hoat dong nay?</string>
+    <string name="yes">Co</string>
+    <string name="no">Ko</string>
 </resources>
